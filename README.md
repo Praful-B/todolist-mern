@@ -16,16 +16,16 @@ Quick Start
 3. Open your browser:
    → http://localhost:5173
 
-API END POINTS
+API END POINTS<br>
+<br>
+GET /api/todos - Get all todos <br>
+GET /api/todos/:id - Get single todo <br>
+POST /api/todos - Create new todo <br>
+PUT /api/todos/:id - Update todo <br>
+DELETE /api/todos/:id - Delete todo <br>
+GET /api/health - Health check <br>
 
-GET /api/todos - Get all todos
-GET /api/todos/:id - Get single todo
-POST /api/todos - Create new todo
-PUT /api/todos/:id - Update todo
-DELETE /api/todos/:id - Delete todo
-GET /api/health - Health check
-
-URLs
-Frontend: http://localhost:5173
-Backend: http://localhost:5000
-Database: mongodb://localhost:27017/todolist
+URLs<br>
+Frontend: http://localhost:5173 <br>
+Backend: http://localhost:5000 <br>
+Database: mongodb://localhost:27017/todolist <br>
